@@ -10,7 +10,7 @@ export default function usePublications() {
     const fetchData = async () => {
       let { data, error } = await supabase
         .from("publications")
-        .select("id, title, link, authors, publisher, publisher_link, year, comments, bibtex, publication_type")
+        .select("id, title, link, authors, publisher, publisher_link, year, comments, bibtex, publication_type, special_note")
         .order("year", { ascending: false }) // latest year first
         .order("created_at", { ascending: false }); // latest paper first inside year
       if (error) console.error(error);

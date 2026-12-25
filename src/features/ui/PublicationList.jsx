@@ -124,7 +124,7 @@ const PublicationList = ({ publications }) => {
                   </span>
                 </div>
 
-                <h3 className={styles.title}>
+                <h3 className={`${styles.title} ${pub.link ? "" : styles.titleNoLink}`}>
                   {pub.link ? (
                     <a href={pub.link} target="_blank" rel="noopener noreferrer">
                       {pub.title}
@@ -154,6 +154,11 @@ const PublicationList = ({ publications }) => {
                   )}
                   {pub.publisher && pub.year && ", "}
                   {pub.year && `${pub.year}.`}
+                  <br />
+          
+                  {pub.special_note?.trim() && (
+                    <span className={styles.specialNote}> {pub.special_note.trim()}</span>
+                  )}
                 </p>
 
                 <div className={styles.links}>

@@ -44,7 +44,7 @@ const EducationPage = () => {
 
                                 <li>
                                     <b>CGPA: </b>
-                                    3.85{" "}
+                                    3.853{" "}
                                     <span className="text-success fst-italic">
                                         [out of 4.00]
                                     </span>
